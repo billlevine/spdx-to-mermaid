@@ -6,7 +6,7 @@
 ##
 ## -------------------------------------------------------------------
 # Flox manifest version managed by Flox CLI
-version = 1
+schema-version = "1.19.0"
 
 
 ## Install Packages --------------------------------------------------
@@ -19,8 +19,10 @@ python3.pkg-path = "python3"
 uv.pkg-path = "uv"
 mermaid-cli.pkg-path = "mermaid-cli"
 just.pkg-path = "just"
+just.outputs = "all"
 chromium.pkg-path = "chromium"
 chromium.systems = ["x86_64-linux", "aarch64-linux"]
+chromium.outputs = "all"
 # gum.pkg-path = "gum"
 # gum.version = "^0.14.5"
 
